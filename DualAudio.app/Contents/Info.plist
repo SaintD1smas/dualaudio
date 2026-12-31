@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>com.dualaudio.menu</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleName</key><string>DualAudio</string>
+    <key>CFBundleDisplayName</key><string>DualAudio</string>
+    <key>CFBundleExecutable</key><string>DualAudio</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleShortVersionString</key><string>1.4</string>
+    <key>LSUIElement</key><true/>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key><array><string>en</string><string>uk</string></array>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>DualAudio listens to test sounds with the MacBook&apos;s microphone for about 20 seconds, to line up the MacBook and the Mac mini in time.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>DualAudio sends the MacBook&apos;s system audio to the Mac mini and plays it on the MacBook at the same time.</string>
+</dict>
+</plist>

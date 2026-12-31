@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "DualAudio слухає тестові сигнали мікрофоном MacBook близько 20 секунд, щоб сумістити звук MacBook і Mac mini в часі.";
+"NSAudioCaptureUsageDescription" = "DualAudio передає системний звук MacBook на Mac mini й одночасно відтворює його на MacBook.";

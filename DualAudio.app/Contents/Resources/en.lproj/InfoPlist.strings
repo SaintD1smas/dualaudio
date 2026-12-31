@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "DualAudio listens to test sounds with the MacBook's microphone for about 20 seconds, to line up the MacBook and the Mac mini in time.";
+"NSAudioCaptureUsageDescription" = "DualAudio sends the MacBook's system audio to the Mac mini and plays it on the MacBook at the same time.";

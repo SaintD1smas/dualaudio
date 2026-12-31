@@ -1,0 +1,16 @@
+.DS_Store
+.claude/
+
+# built by build.sh
+DualAudioSender
+DualAudioReceiver
+DualAudioCalibrate
+DualAudio.app/Contents/MacOS/
+DualAudio.app/Contents/_CodeSignature/
+DualAudioSpeaker.app/Contents/MacOS/
+DualAudioSpeaker.app/Contents/_CodeSignature/
+
+# the owner's own notes and old versions
+NOTES.md
+legacy/
+previous/
